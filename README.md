@@ -1,19 +1,18 @@
-🚗 CarWorth · Used Car Price Estimator
+## 🚗 CarWorth · Used Car Price Estimator
 From a trained model to a real, usable product
 
-Show Image Show Image Show Image Show Image Show Image Show Image
 
 CS-3105 Machine Learning · Lab 07
 
-✨ Features · 🏗️ Architecture · 🚀 Quick Start · 🔌 API · 📊 Model
+## ✨ Features · 🏗️ Architecture · 🚀 Quick Start · 🔌 API · 📊 Model
 
-📖 About
+## 📖 About
 
-In Lab 06 we trained a Multiple Linear Regression model on used-car ads from OLX Pakistan. A trained model inside a notebook is not useful to a real person, so this project turns it into a complete mini-product:
+we trained a Multiple Linear Regression model on used-car ads from OLX Pakistan. A trained model inside a notebook is not useful to a real person, so this project turns it into a complete mini-product:
 
 💾 Save the model → ⚡ Serve it through an API → 🎨 Guide the user with a clean web form → 💰 Show a clear price estimate
 
-✨ Features
+## ✨ Features
 🚘 Estimates prices for 6 popular cars in Pakistan: Alto, Cultus VXR, Mehran VXR, City, Civic and Corolla GLI
 🎛️ Simple inputs: car model, year, mileage (km) and fuel type (Petrol / CNG)
 💰 Shows the estimate in PKR and lakh, with an animated result
@@ -22,14 +21,16 @@ In Lab 06 we trained a Multiple Linear Regression model on used-car ads from OLX
 🌗 Dark / light theme and a responsive layout for phones
 🟢 Live API status indicator
 ✅ Input is validated twice: in the form and again in the API
-🏗️ Architecture
+
+
+## 🏗️ Architecture
  👤 Person              🌐 Website              ⚡ FastAPI              🧠 Saved model
 ┌──────────┐  fills   ┌───────────┐  POST    ┌───────────┐  load   ┌───────────────┐
 │  Picks a │ ───────▶ │ index.html│ ───────▶ │ /predict  │ ──────▶ │ model.joblib  │
 │   car    │          │  app.js   │ ◀─────── │ /options  │ ◀────── │ (Pipeline)    │
 └──────────┘ ◀─────── └───────────┘   JSON   │ /health   │ estimate└───────────────┘
               estimate                        └───────────┘
-📁 Project Structure
+## 📁 Project Structure
 car-price-app/
 ├── 📄 train.py                  # trains the model once and saves it
 ├── 📄 requirements.txt          # Python dependencies
@@ -53,7 +54,8 @@ car-price-app/
 │
 └── 🧪 tests/
     └── test_api.py              # good and bad request checks
-🚀 Quick Start
+
+## 🚀 Quick Start
 1️⃣ Clone the repository
 bash
 git clone https://github.com/<your-username>/<your-repo>.git
@@ -71,13 +73,14 @@ You should see Saved -> saved-model with the test metrics.
 bash
 python -m uvicorn api.main:app --reload
 5️⃣ Open it 🎉
-What	Link
+
+## What	Link
 🌐 Website	http://127.0.0.1:8000
 📚 API docs (Swagger)	http://127.0.0.1:8000/docs
 🧪 Run the tests
 bash
 python -m pytest -q tests
-🔌 API Reference
+## 🔌 API Reference
 Method	Route	Purpose
 GET	/health	Is the API and model ready?
 GET	/options	Valid cars, year range and model quality for the form
@@ -107,7 +110,7 @@ json
 
 Invalid input (unknown car, impossible year, negative km) returns a clear 422 error message instead of a blank result.
 
-📊 The Model
+## 📊 The Model
 Item	Detail
 🗂️ Data	Cleaned OLX Pakistan used-car ads
 🧹 Filters	Cash ads · 2005–2018 · Petrol/CNG · 1–40 lakh · 1,000–300,000 km
@@ -139,10 +142,12 @@ Layer	Tools
 🏷️ Add city, variant and condition as inputs
 🔄 Retrain regularly with fresh listings
 ☁️ Deploy online (Render / Vercel)
-👩‍💻 Author
+
+## 👩‍💻 Author
 
 Zarnab Fatima · 
-🎓 Course: CS-3105 Machine Learning 
+
+## 🎓 Course: CS-3105 Machine Learning 
 Lab 👨‍🏫 Instructor: Engr. Muhammad Awais
 
 ⭐ If you found this project useful, give it a star!
