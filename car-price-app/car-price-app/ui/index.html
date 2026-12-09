@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CarWorth · Used Car Price Estimator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="orb o1"></div><div class="orb o2"></div>
+
+<header class="top">
+  <div class="brand"><span class="logo">◆</span> CarWorth</div>
+  <div class="top-right">
+    <span class="status" id="status"><i></i><span>Connecting…</span></span>
+    <button class="icon-btn" id="theme" aria-label="Toggle light or dark theme">◐</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="eyebrow">Pakistan used-car market · Linear Regression</p>
+    <h1>What is your car <span class="grad">really worth?</span></h1>
+    <p class="sub">Pick a car, tell us the year and mileage, and get an instant price estimate trained on thousands of real OLX Pakistan listings.</p>
+  </section>
+
+  <div class="grid">
+    <form id="form" class="card" novalidate>
+      <fieldset>
+        <legend><b>1</b> Choose your car</legend>
+        <div class="cars" id="cars" role="radiogroup" aria-label="Car model">
+          <div class="skeleton h"></div><div class="skeleton h"></div><div class="skeleton h"></div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend><b>2</b> Model year <output id="yearOut">2014</output></legend>
+        <input type="range" id="year" min="2005" max="2018" value="2014" aria-label="Model year">
+        <div class="ticks"><span>2005</span><span>2018</span></div>
+      </fieldset>
+
+      <fieldset>
+        <legend><b>3</b> Mileage (km)</legend>
+        <div class="km-row">
+          <input type="number" id="km" min="0" max="1000000" step="1000" value="85000" inputmode="numeric" aria-label="Mileage in kilometres">
+          <span class="unit">km</span>
+        </div>
+        <input type="range" id="kmRange" min="0" max="300000" step="5000" value="85000" aria-label="Mileage slider">
+      </fieldset>
+
+      <fieldset>
+        <legend><b>4</b> Fuel type</legend>
+        <div class="seg" role="radiogroup" aria-label="Fuel type">
+          <label><input type="radio" name="fuel" value="Petrol" checked><span>⛽ Petrol</span></label>
+          <label><input type="radio" name="fuel" value="CNG"><span>🌿 CNG</span></label>
+        </div>
+      </fieldset>
+
+      <p class="error" id="error" role="alert" hidden></p>
+      <button class="cta" id="go" type="submit"><span class="btn-text">Estimate price</span><span class="spin"></span></button>
+    </form>
+
+    <aside class="card result" id="result" aria-live="polite">
+      <div class="empty" id="empty">
+        <div class="car-art">🚗</div>
+        <h2>Your estimate will appear here</h2>
+        <p>Fill in the form and press <b>Estimate price</b>.</p>
+      </div>
+      <div class="filled" id="filled" hidden>
+        <p class="label" id="carName">—</p>
+        <div class="price"><small>PKR</small><span id="price">0</span></div>
+        <p class="lakh" id="lakh">—</p>
+        <div class="range">
+          <div class="bar"><div class="fill" id="fill"></div><div class="dot" id="dot"></div></div>
+          <div class="rl"><span id="low">—</span><span>likely range</span><span id="high">—</span></div>
+        </div>
+        <div class="warn" id="warn" hidden><span>⚠</span><p id="warnText"></p></div>
+        <p class="fine" id="fine"></p>
+      </div>
+    </aside>
+  </div>
+
+  <footer>Estimate only — not a final valuation. Condition, variant and accident history are not part of the model.</footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

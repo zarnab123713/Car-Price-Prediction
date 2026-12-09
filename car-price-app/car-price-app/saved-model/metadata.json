@@ -1,0 +1,77 @@
+{
+  "name": "used-car-price-linear-regression",
+  "saved_on": "2026-12-09",
+  "source_data": "pakistan_used_cars_clean.csv",
+  "ref_year": 2020,
+  "how_made": "Cash ads, 2005-2018, Petrol/CNG, 1-40 lakh, 1k-300k km; one-hot Model (drop first) + LinearRegression; split 80/20 random_state=42",
+  "python": "3.15.3",
+  "scikit_learn": "1.9.1",
+  "cars": [
+    {
+      "id": "Alto",
+      "brand": "Suzuki",
+      "label": "Alto",
+      "count": 971,
+      "year_min": 2005,
+      "year_max": 2018,
+      "km_max": 300000,
+      "cng_count": 448,
+      "median_lakh": 5.4
+    },
+    {
+      "id": "City",
+      "brand": "Honda",
+      "label": "City",
+      "count": 286,
+      "year_min": 2005,
+      "year_max": 2018,
+      "km_max": 280000,
+      "cng_count": 10,
+      "median_lakh": 13.93
+    },
+    {
+      "id": "Civic",
+      "brand": "Honda",
+      "label": "Civic",
+      "count": 318,
+      "year_min": 2005,
+      "year_max": 2018,
+      "km_max": 290000,
+      "cng_count": 5,
+      "median_lakh": 14.5
+    },
+    {
+      "id": "Corolla GLI",
+      "brand": "Toyota",
+      "label": "Corolla GLI",
+      "count": 724,
+      "year_min": 2005,
+      "year_max": 2018,
+      "km_max": 300000,
+      "cng_count": 54,
+      "median_lakh": 16.0
+    },
+    {
+      "id": "Cultus VXR",
+      "brand": "Suzuki",
+      "label": "Cultus VXR",
+      "count": 1107,
+      "year_min": 2005,
+      "year_max": 2018,
+      "km_max": 298753,
+      "cng_count": 527,
+      "median_lakh": 6.6
+    },
+    {
+      "id": "Mehran VXR",
+      "brand": "Suzuki",
+      "label": "Mehran VXR",
+      "count": 422,
+      "year_min": 2005,
+      "year_max": 2018,
+      "km_max": 300000,
+      "cng_count": 158,
+      "median_lakh": 4.5
+    }
+  ]
+}

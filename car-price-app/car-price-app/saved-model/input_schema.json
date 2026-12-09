@@ -1,0 +1,6 @@
+{
+  "model": "one of /options cars[].id",
+  "year": "int 2000-2026 (trained on 2005-2018)",
+  "km": "int 0-1,000,000 (trained on 1,000-300,000)",
+  "fuel": "Petrol | CNG"
+}
