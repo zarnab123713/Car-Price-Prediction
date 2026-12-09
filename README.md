@@ -130,7 +130,7 @@ python -m uvicorn api.main:app --reload
 
 ## What	Link
 
-🌐 Website	http://127.0.0.1:8000
+🌐 Website https://car-price-prediction-five-theta.vercel.app/
 
 📚 API docs (Swagger)	http://127.0.0.1:8000/docs
 
